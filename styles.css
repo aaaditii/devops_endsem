@@ -59,10 +59,6 @@ button {
   border: none;
   border-radius: 10px;
   font-size: 16px;
-  cursor: pointer;
-  transition: background 0.2s ease;
 }
 
-button:hover {
-  background: #1d4ed8;
-}
+
